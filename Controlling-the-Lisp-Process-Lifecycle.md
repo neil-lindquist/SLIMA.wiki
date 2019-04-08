@@ -2,6 +2,6 @@ There are multiple commands for starting and accessing the Lisp Process.  All of
 * `slime:start` - Starts the Lisp process and connects to it
 * `slime:connect` - Connects (or reconnects) to a running Lisp process
 * `slime:restart` - Quits the current Lisp process, starts a new process, and connects to the new one.
-* `slime:disconnect` - Disconnects to the current Lisp process without killing it
+* `slime:disconnect` - Disconnects from the current Lisp process and kills it
 
 In addition, closing the REPL tab will quit the Lisp process.
