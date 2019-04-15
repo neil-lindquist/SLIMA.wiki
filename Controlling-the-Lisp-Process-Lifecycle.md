@@ -1,7 +1,7 @@
-There are multiple commands for starting and accessing the Lisp Process.  All of these commands are accessible from Atom's command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd>).
+There are multiple commands for starting and accessing the Lisp Process.  All of these commands are accessible from Atom's command palette (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>p</kbd>) and from the `Packages > SLIMA` menu.  In addition, closing the REPL tab will quit the Lisp process.
 * `slime:start` - Starts the Lisp process and connects to it
 * `slime:connect` - Connects (or reconnects) to a running Lisp process
 * `slime:restart` - Quits the current Lisp process, starts a new process, and connects to the new one.
 * `slime:disconnect` - Disconnects from the current Lisp process and kills it
 
-In addition, closing the REPL tab will quit the Lisp process.
+The command used to start the Lisp process can be configured from the SLIMA settings page.  The basic setup takes a Lisp executable and the directory of the slime download.  This will work for most commonly used Common Lisp implementations, and the default `start-swank.lisp` starter file.  However, the process can be more carefully configured for users who need the control.  First, if the slime path field points to a file instead of a directory, that file will be used instead of the `start-swank.lisp` file.  Second, in the advanced features, there is a field to explicitly set the command used to start lisp.  This is used as the command if it's not empty.  The command is run by `cmd` or `/bin/sh`, and inherits the environment that Atom was launched in.  Currently, SLIMA can only connect to swank servers running on `localhost` and port 4005.
