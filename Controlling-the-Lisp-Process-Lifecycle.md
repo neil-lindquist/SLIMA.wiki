@@ -16,4 +16,4 @@ The [linedit](https://www.common-lisp.net/project/linedit/) package recommends r
 Some applications require a larger heap than default.  On SBCL, this can be configured with `sbcl --dynamic-space-size 2560 --load /path/to/slime/start-swank.lisp`
 
 ##### Qlot
-[Qlot](https://github.com/fukamachi/qlot) allows for project specific Quicklisp distributions and provides a executable.  So, you can run qlot with the current directory using `qlot exec ros -S . run /path/to/slime/start-swank.lisp`.  Note that the directory of the active file is used as the current working directory.
+[Qlot](https://github.com/fukamachi/qlot) allows for project specific Quicklisp distributions and provides a executable.  So, you can run qlot with the current directory using `qlot exec ros -S . run /path/to/slime/start-swank.lisp`.  Note that the root directory of the current project is used as the current working directory, with the directory of the active file as a fall back.
